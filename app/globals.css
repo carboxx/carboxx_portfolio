@@ -1057,12 +1057,15 @@ main {
 
 .chat-enter {
   position: absolute;
-  right: 28px;
-  bottom: 24px;
+  left: 50%;
+  bottom: 12px;
   z-index: 4;
   display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: 14px;
+  gap: 4px;
+  width: max-content;
+  transform: translateX(-50%);
   color: rgba(255, 255, 255, 0.68);
   font-size: 11px;
   font-weight: 800;
@@ -1081,6 +1084,19 @@ main {
   font-size: 16px;
   font-style: normal;
   transition: background-color 200ms ease, transform 200ms ease;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .chat-enter i {
+    animation: scroll-cue-bounce 2s ease-in-out infinite;
+  }
+}
+
+@keyframes scroll-cue-bounce {
+  0%, 50%, 100% { transform: translateY(0); }
+  65% { transform: translateY(5px); }
+  80% { transform: translateY(0); }
+  90% { transform: translateY(3px); }
 }
 
 .chat-enter:hover i,
@@ -2081,12 +2097,11 @@ main {
   }
 
   .chat-enter {
-    right: 12px;
     bottom: 8px;
   }
 
   .chat-enter > span {
-    display: none;
+    display: block;
   }
 
   .chat-enter i {
@@ -2374,8 +2389,10 @@ main {
 
 /* Focused portfolio pass: concise chat, editorial experience, selected work. */
 .chat-card--intro {
+  top: calc(50% - 28px);
   width: min(940px, calc(100% - 56px));
-  height: min(690px, calc(100svh - 72px));
+  height: min(690px, calc(100svh - 160px));
+  min-height: 0;
   background: rgba(18, 19, 23, 0.94);
   backdrop-filter: none;
 }
@@ -2708,9 +2725,10 @@ body::before {
 
 @media (max-width: 800px) {
   .chat-card--intro {
+    top: calc(50% - 32px);
     width: calc(100% - 24px);
-    height: calc(100svh - 76px);
-    min-height: 610px;
+    height: calc(100svh - 112px);
+    min-height: 0;
   }
 
   .contact-section {
@@ -2938,10 +2956,17 @@ body::before {
   }
 
   .chat-identity span {
-    max-width: 185px;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
+    line-height: 1.45;
+    text-wrap: balance;
+  }
+
+  .chat-identity {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .chat-card-meta {
+    flex-shrink: 0;
   }
 }
 
