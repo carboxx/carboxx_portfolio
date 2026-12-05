@@ -147,15 +147,15 @@ function getFallbackResponse(message: string, context: string[]): string {
 
   // Simple pattern matching for common questions
   if (lowerMessage.includes('chi') || lowerMessage.includes('about') || lowerMessage.includes('sei')) {
-    return "Antonio Carbone è un Ingegnere Informatico e AI Engineer. Lavora tra intelligenza artificiale applicata, sviluppo software e progettazione di prodotto.";
+    return "Antonio Carbone è un Ingegnere Informatico e AI Engineer. È specializzato in Agentic AI e Generative AI. Da settembre 2026 lavora in Capgemini Engineering a Napoli su sistemi multi-agente, Advanced RAG e Document Intelligence.";
   }
 
   if (lowerMessage.includes('progetto') || lowerMessage.includes('project')) {
-    return "I lavori presentati sono SoulAI, sviluppato nel contesto del lavoro in Affinity; BePlanny, iniziativa privata nata con un collega; e Smart Finance AI, progetto open source disponibile su GitHub.";
+    return "I lavori presentati sono SoulAI, sviluppato nel contesto del precedente lavoro in AffinityLab; BePlanny, iniziativa privata nata con un collega; e Smart Finance AI, progetto open source disponibile su GitHub.";
   }
 
   if (lowerMessage.includes('skill') || lowerMessage.includes('competenz') || lowerMessage.includes('tecnolog')) {
-    return "Antonio lavora su machine learning, deep learning, NLP e sistemi conversazionali, insieme allo sviluppo backend e frontend necessario per integrarli in prodotti completi.";
+    return "Antonio è specializzato in Agentic AI, Generative AI e LLM Engineering: sistemi multi-agente, Advanced RAG e Document Intelligence. Utilizza Python, LangChain, LangGraph, Deep Agents, AWS, Amazon Bedrock e GitLab.";
   }
 
   if (lowerMessage.includes('contatt') || lowerMessage.includes('email') || lowerMessage.includes('contact')) {

@@ -15,7 +15,8 @@ const content = {
       title: <>Ingegneria prima.<br />AI nel mondo reale, oggi.</>,
       intro: 'La formazione mi ha dato il metodo. Il lavoro mi ha insegnato a trasformarlo in decisioni, software e prodotti che devono funzionare davvero.',
       items: [
-        { period: '2024 - oggi', kind: 'Lavoro', role: 'AI Engineer', place: 'Affinity', text: 'Gestisco progetti AI dai requisiti alla produzione, unendo sviluppo, scelte tecniche e coordinamento del lavoro.' },
+        { period: 'settembre 2026 - oggi', kind: 'Lavoro', role: 'AI Engineer', place: 'Capgemini Engineering · Napoli', text: 'Agentic AI & LLM Engineering: architetture multi-agente, Advanced RAG e automazione dell’analisi, verifica e validazione dei requisiti ingegneristici.' },
+        { period: '2024 - settembre 2026', kind: 'Lavoro', role: 'AI Engineer', place: 'AffinityLab', text: 'Ho seguito progetti AI dai requisiti alla produzione, unendo sviluppo, scelte tecniche e coordinamento del lavoro.' },
         { period: '2020 - 2025', kind: 'Formazione', role: 'Laurea magistrale in Ingegneria Informatica', place: 'Università degli Studi di Salerno · curriculum Artificial Intelligence', text: 'Un percorso focalizzato su intelligenza artificiale, machine learning e sistemi software complessi.' },
         { period: '2025', kind: 'Tesi magistrale', role: 'Artificial Vision', place: 'Università degli Studi di Salerno', text: 'Il progetto di ricerca con cui ho concluso il percorso magistrale, concentrato sull’applicazione di tecniche di visione artificiale.' },
         { period: '2016 - 2020', kind: 'Formazione', role: 'Laurea triennale in Ingegneria Informatica', place: 'Università degli Studi di Salerno', text: 'Le fondamenta: programmazione, architetture, dati e metodo ingegneristico.' },
@@ -23,15 +24,16 @@ const content = {
     },
     projects: {
       eyebrow: 'Esperienza attuale',
-      title: <>AI Engineer<br />in Affinity.</>,
-      period: '2024 — oggi',
+      title: <>AI Engineer<br />in Capgemini<br />Engineering.</>,
+      period: 'Settembre 2026 — oggi · Napoli, Italia',
       paragraphs: [
-        'Dal 2024 lavoro in Affinity come AI Engineer. Progetto e sviluppo soluzioni basate su machine learning, computer vision, NLP e AI conversazionale, seguendo i progetti dall’analisi del problema e dei requisiti fino all’integrazione nei prodotti e nei processi del cliente.',
-        'Nel concreto alterno ricerca e implementazione: definisco architetture, sviluppo servizi backend e interfacce, preparo prototipi, porto i componenti in produzione e coordino le attività tecniche con il team.',
+        'In Capgemini Engineering mi occupo di Agentic AI & LLM Engineering, applicando la Generative AI al Systems Engineering. Progetto architetture agentiche e sistemi multi-agente che orchestrano modelli linguistici e strumenti.',
+        'Sviluppo soluzioni Advanced RAG e Document Intelligence per automatizzare l’analisi, la verifica e la validazione dei requisiti ingegneristici.',
       ],
-      product: 'In questo contesto ho lavorato anche a SoulAI, un prodotto conversazionale di cui ho seguito progettazione tecnica, sviluppo e integrazione.',
-      companyLink: 'Visita Affinity',
-      companyHref: 'https://www.affinitylab.it/',
+      product: 'Prima, in AffinityLab (2024 – settembre 2026), ho lavorato anche a SoulAI, contribuendo alla progettazione tecnica, allo sviluppo e all’integrazione del prodotto conversazionale.',
+      technologies: 'Python · LangChain · LangGraph · Deep Agents · AWS · Amazon Bedrock · GitLab',
+      companyLink: 'Visita Capgemini',
+      companyHref: 'https://www.capgemini.com/',
       privateEyebrow: 'Progetto imprenditoriale',
       privateTitle: 'BePlanny',
       privateText: 'Nato con un collega per semplificare la gestione delle attività che lavorano su appuntamento. Ho contribuito alla visione del prodotto e allo sviluppo dell’ecosistema web e mobile; i dettagli interni restano privati.',
@@ -67,7 +69,7 @@ const content = {
       email: 'Email',
       elsewhere: 'Altrove',
       location: 'Salerno, Italia',
-      role: 'Ingegnere informatico / AI Engineer',
+      role: 'AI Engineer / Agentic AI & Generative AI',
     },
   },
   en: {
@@ -79,7 +81,8 @@ const content = {
       title: <>Engineering first.<br />AI in the real world, today.</>,
       intro: 'Education gave me the method. Work taught me how to turn it into decisions, software and products that have to perform in the real world.',
       items: [
-        { period: '2024 - present', kind: 'Work', role: 'AI Engineer', place: 'Affinity', text: 'I lead AI projects from requirements to production, combining development, technical decisions and team coordination.' },
+        { period: 'September 2026 - present', kind: 'Work', role: 'AI Engineer', place: 'Capgemini Engineering · Naples, Italy', text: 'Agentic AI & LLM Engineering: multi-agent architectures, Advanced RAG and automation of engineering requirements analysis, verification and validation.' },
+        { period: '2024 - September 2026', kind: 'Work', role: 'AI Engineer', place: 'AffinityLab', text: 'I took AI projects from requirements to production, combining development, technical decisions and team coordination.' },
         { period: '2020 - 2025', kind: 'Education', role: 'MSc in Computer Engineering', place: 'University of Salerno · Artificial Intelligence curriculum', text: 'A programme focused on artificial intelligence, machine learning and complex software systems.' },
         { period: '2025', kind: 'Master’s thesis', role: 'Artificial Vision', place: 'University of Salerno', text: 'The research project that completed my master’s degree, focused on the application of computer vision techniques.' },
         { period: '2016 - 2020', kind: 'Education', role: 'BSc in Computer Engineering', place: 'University of Salerno', text: 'The foundations: programming, computer architecture, data and engineering method.' },
@@ -87,15 +90,16 @@ const content = {
     },
     projects: {
       eyebrow: 'Current experience',
-      title: <>AI Engineer<br />at Affinity.</>,
-      period: '2024 — present',
+      title: <>AI Engineer<br />at Capgemini<br />Engineering.</>,
+      period: 'September 2026 — present · Naples, Italy',
       paragraphs: [
-        'I have worked at Affinity as an AI Engineer since 2024. I design and develop solutions involving machine learning, computer vision, NLP and conversational AI, following projects from problem and requirements analysis through integration into client products and processes.',
-        'In practice, I move between research and implementation: defining architectures, developing backend services and interfaces, building prototypes, taking components into production and coordinating technical work with the team.',
+        'At Capgemini Engineering, I specialise in Agentic AI & LLM Engineering, applying Generative AI to Systems Engineering. I design agentic architectures and multi-agent systems that orchestrate language models and tools.',
+        'I develop Advanced RAG and Document Intelligence solutions to automate the analysis, verification and validation of engineering requirements.',
       ],
-      product: 'In this context, I also worked on SoulAI, a conversational product whose technical design, development and integration I helped shape.',
-      companyLink: 'Visit Affinity',
-      companyHref: 'https://www.affinitylab.it/',
+      product: 'Previously, at AffinityLab (2024 – September 2026), I also worked on SoulAI, contributing to the technical design, development and integration of the conversational product.',
+      technologies: 'Python · LangChain · LangGraph · Deep Agents · AWS · Amazon Bedrock · GitLab',
+      companyLink: 'Visit Capgemini',
+      companyHref: 'https://www.capgemini.com/',
       privateEyebrow: 'Entrepreneurial project',
       privateTitle: 'BePlanny',
       privateText: 'Started with a colleague to simplify operations for appointment-based businesses. I contributed to the product vision and to the web and mobile ecosystem; internal details remain private.',
@@ -131,7 +135,7 @@ const content = {
       email: 'Email',
       elsewhere: 'Elsewhere',
       location: 'Salerno, Italy',
-      role: 'Computer Engineer / AI Engineer',
+      role: 'AI Engineer / Agentic AI & Generative AI',
     },
   },
 } as const;
@@ -182,8 +186,9 @@ export default function PortfolioHome({ locale }: { locale: Locale }) {
           <div className="work-title"><p className="overline">{copy.projects.eyebrow}</p><h2 id="projects-title">{copy.projects.title}</h2><span>{copy.projects.period}</span></div>
           <div className="work-copy">
             {copy.projects.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
-            <p className="work-product">{copy.projects.product}</p>
+            <p>{copy.projects.technologies}</p>
             <a href={copy.projects.companyHref} target="_blank" rel="noreferrer">{copy.projects.companyLink} <span aria-hidden="true">↗</span></a>
+            <p className="work-product">{copy.projects.product}</p>
           </div>
         </div>
         <article className="private-project reveal-row">

@@ -6,12 +6,15 @@ import './globals.css';
 const sharedMetadata: Metadata = {
   metadataBase: siteUrl,
   title: 'Antonio Carbone | Computer Engineer and AI Engineer',
-  description: 'Portfolio of Antonio Carbone, Computer Engineer and AI Engineer based in Salerno, Italy.',
+  description: 'Antonio Carbone, AI Engineer specialising in Agentic AI and Generative AI. At Capgemini Engineering, he develops multi-agent systems, Advanced RAG and Document Intelligence.',
   keywords: [
     'Antonio Carbone ingegnere',
     'Antonio Carbone ingegnere informatico',
     'Antonio Carbone AI Engineer',
     'AI Engineer',
+    'Agentic AI',
+    'Generative AI',
+    'LLM Engineering',
     'Ingegnere informatico Salerno',
     'Intelligenza artificiale',
   ],
@@ -22,7 +25,7 @@ const sharedMetadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Antonio Carbone | Ingegnere informatico e AI Engineer',
-    description: 'Esperienza, formazione e prodotti digitali costruiti tra software e intelligenza artificiale.',
+    description: 'AI Engineering, Agentic AI e Generative AI: sistemi multi-agente, Advanced RAG e Document Intelligence.',
   },
   verification: { google: process.env.GOOGLE_SITE_VERIFICATION },
 };
@@ -53,7 +56,7 @@ export default async function RootLayout({
               name: 'Antonio Carbone',
               url: siteUrl.toString(),
               image: new URL('/antonio-photo.jpg', siteUrl).toString(),
-              description: 'Ingegnere informatico e AI Engineer a Salerno, specializzato in intelligenza artificiale, sviluppo software e prodotti digitali.',
+              description: 'Ingegnere informatico e AI Engineer specializzato in Agentic AI, Generative AI e LLM Engineering.',
               jobTitle: ['Ingegnere informatico e AI Engineer', 'Computer Engineer and AI Engineer'],
               address: {
                 '@type': 'PostalAddress',
@@ -66,7 +69,7 @@ export default async function RootLayout({
               },
               worksFor: {
                 '@type': 'Organization',
-                name: 'Affinity',
+                name: 'Capgemini Engineering',
               },
               sameAs: [
                 'https://github.com/carboxx',
@@ -76,6 +79,11 @@ export default async function RootLayout({
                 'Intelligenza artificiale',
                 'Artificial intelligence',
                 'Machine learning',
+                'Agentic AI',
+                'Generative AI',
+                'LLM Engineering',
+                'Advanced RAG',
+                'Document Intelligence',
                 'Sviluppo software',
                 'Prodotti digitali',
               ],

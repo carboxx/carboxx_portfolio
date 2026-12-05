@@ -13,7 +13,7 @@ export default function OpenGraphImage() {
         <span style={{ color: '#e2f45c' }}>AI Engineer.</span>
       </div>
       <div style={{ display: 'flex', justifyContent: 'space-between', borderTop: '1px solid rgba(255,255,255,0.4)', paddingTop: '24px', fontSize: 24 }}>
-        <span>Software · AI · Product</span><span>antoniocarbone.com</span>
+        <span>Agentic AI · Generative AI · LLM Engineering</span><span>antoniocarbone.com</span>
       </div>
     </div>,
     size,

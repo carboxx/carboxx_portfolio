@@ -3,7 +3,7 @@ import PortfolioHome from '@/components/PortfolioHome';
 
 export const metadata: Metadata = {
   title: 'Antonio Carbone | Computer Engineer and AI Engineer',
-  description: 'Antonio Carbone is a Computer Engineer and AI Engineer based in Salerno, Italy. Explore his work at Affinity, AI projects and professional journey.',
+  description: 'Antonio Carbone, AI Engineer specialising in Agentic AI and Generative AI. At Capgemini Engineering, he develops multi-agent systems, Advanced RAG and Document Intelligence.',
   alternates: { canonical: '/en', languages: { 'it-IT': '/', en: '/en', 'x-default': '/' } },
   openGraph: {
     type: 'website',
@@ -12,12 +12,12 @@ export const metadata: Metadata = {
     locale: 'en_US',
     alternateLocale: ['it_IT'],
     title: 'Antonio Carbone | Computer Engineer and AI Engineer',
-    description: 'Experience, education and digital products built at the intersection of software and artificial intelligence.',
+    description: 'Antonio Carbone, AI Engineer specialising in Agentic AI and Generative AI. At Capgemini Engineering, he develops multi-agent systems, Advanced RAG and Document Intelligence.',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Antonio Carbone | Computer Engineer and AI Engineer',
-    description: 'Computer Engineer and AI Engineer in Salerno, Italy. Experience, projects and digital products.',
+    description: 'Antonio Carbone, AI Engineer specialising in Agentic AI and Generative AI. At Capgemini Engineering, he develops multi-agent systems, Advanced RAG and Document Intelligence.',
   },
 };
 

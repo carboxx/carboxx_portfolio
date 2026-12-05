@@ -10,8 +10,8 @@ const heroCopy = {
   it: {
     messages: [
       'Ciao, sono Antonio.',
-      'Sono un ingegnere informatico specializzato in Intelligenza Artificiale.',
-      'Oggi in Affinity porto soluzioni AI dall’idea all’integrazione: modelli, software e prodotto.',
+      'Sono un ingegnere informatico specializzato in Agentic AI e Generative AI.',
+      'In Capgemini Engineering progetto sistemi multi-agente e soluzioni che collegano LLM, documenti e strumenti.',
       'Ma il codice è solo una parte. Ho guidato una community universitaria e rappresentato gli studenti nel Consiglio di Amministrazione di UniSa.',
       'Qui trovi ciò che costruisco e il percorso che mi ha portato fin qui.',
     ],
@@ -22,14 +22,14 @@ const heroCopy = {
     continue: 'Scorri per scoprire',
     beforePortrait: 'Costruisco sistemi AI',
     afterPortrait: <>che diventano <em>prodotti.</em></>,
-    subtitle: 'Intelligenza artificiale, software e visione di prodotto per problemi reali.',
-    role: 'Ingegnere informatico · AI Engineer',
+    subtitle: 'Agentic AI, Generative AI e software per collegare modelli, conoscenza e strumenti.',
+    role: 'AI Engineer · Agentic AI & LLM Engineering',
   },
   en: {
     messages: [
       'Hi, I’m Antonio.',
-      'I’m a Computer Engineer specialising in Artificial Intelligence.',
-      'At Affinity, I take AI solutions from idea to integration: models, software and product.',
+      'I’m a Computer Engineer specialising in Agentic AI and Generative AI.',
+      'At Capgemini Engineering, I design multi-agent systems and solutions connecting LLMs, documents and tools.',
       'But code is only part of the story. I led a university community and represented students on the UniSa Board of Directors.',
       'Here you can explore what I build and the journey that brought me here.',
     ],
@@ -40,8 +40,8 @@ const heroCopy = {
     continue: 'Scroll to explore',
     beforePortrait: 'I build AI systems',
     afterPortrait: <>that become <em>products.</em></>,
-    subtitle: 'Artificial intelligence, software and product thinking applied to real problems.',
-    role: 'Computer Engineer · AI Engineer',
+    subtitle: 'Agentic AI, Generative AI and software connecting models, knowledge and tools.',
+    role: 'AI Engineer · Agentic AI & LLM Engineering',
   },
 } as const;
 

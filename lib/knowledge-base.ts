@@ -9,15 +9,21 @@ type KnowledgeItem = {
 export const knowledgeBase: KnowledgeItem[] = [
   {
     id: 'about',
-    content: 'Antonio Carbone è un Ingegnere Informatico e AI Engineer con base a Salerno. Lavora tra intelligenza artificiale applicata, sviluppo software e progettazione di prodotto.',
+    content: 'Antonio Carbone è un Ingegnere Informatico e AI Engineer con base a Salerno. È specializzato in AI Engineering, Agentic AI e Generative AI. Da settembre 2026 lavora in Capgemini Engineering a Napoli.',
     category: 'personal',
     keywords: ['antonio', 'chi', 'profilo', 'about', 'ingegnere', 'engineer'],
   },
   {
     id: 'current-role',
-    content: 'Dal 2024 Antonio lavora come AI Engineer in Affinity srl. Segue soluzioni AI dall’analisi del problema alla prototipazione, allo sviluppo e all’integrazione nei processi reali.',
+    content: 'Da settembre 2026 Antonio lavora come AI Engineer in Capgemini Engineering a Napoli, Italia, con specializzazione in Agentic AI & LLM Engineering. Progetta architetture agentiche e sistemi multi-agente, soluzioni Advanced RAG e Document Intelligence. Orchestra LLM, agenti e strumenti per automatizzare analisi, verifica e validazione dei requisiti ingegneristici.',
     category: 'experience',
-    keywords: ['affinity', 'lavoro', 'esperienza', 'ruolo', 'current'],
+    keywords: ['capgemini', 'lavoro', 'esperienza', 'ruolo', 'current', 'agentic', 'requisiti'],
+  },
+  {
+    id: 'affinitylab',
+    content: 'Dal 2024 a settembre 2026 Antonio ha lavorato come AI Engineer in AffinityLab, seguendo progetti AI dai requisiti alla produzione e contribuendo a SoulAI.',
+    category: 'experience',
+    keywords: ['affinity', 'affinitylab', 'precedente', 'esperienza'],
   },
   {
     id: 'internship',
@@ -33,7 +39,7 @@ export const knowledgeBase: KnowledgeItem[] = [
   },
   {
     id: 'soul-ai',
-    content: 'SoulAI è un prodotto conversazionale a cui Antonio ha lavorato nel contesto del suo ruolo in Affinity, contribuendo alla progettazione tecnica, allo sviluppo e all’integrazione del sistema.',
+    content: 'SoulAI è un prodotto conversazionale a cui Antonio ha lavorato nel contesto del suo ruolo in AffinityLab, contribuendo alla progettazione tecnica, allo sviluppo e all’integrazione del sistema.',
     category: 'project',
     keywords: ['soul', 'affinity', 'prodotto', 'conversazionale'],
   },
@@ -57,9 +63,9 @@ export const knowledgeBase: KnowledgeItem[] = [
   },
   {
     id: 'skills',
-    content: 'Le aree di lavoro di Antonio comprendono machine learning, deep learning, NLP, sistemi conversazionali, sviluppo backend e frontend e integrazione end-to-end di prodotti software basati su AI.',
+    content: 'Antonio lavora su Agentic AI, Generative AI, LLM Engineering, sistemi multi-agente, Advanced RAG e Document Intelligence. Le tecnologie utilizzate comprendono Python, LangChain, LangGraph, Deep Agents, AWS, Amazon Bedrock e GitLab, insieme alle competenze in machine learning, NLP e sviluppo software.',
     category: 'skills',
-    keywords: ['competenze', 'skill', 'machine learning', 'nlp', 'backend', 'frontend'],
+    keywords: ['competenze', 'skill', 'machine learning', 'nlp', 'backend', 'frontend', 'tecnologie', 'python', 'langchain', 'langgraph', 'bedrock', 'gitlab'],
   },
   {
     id: 'contact',

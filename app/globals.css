@@ -3037,6 +3037,17 @@ body::before {
   line-height: 0.9;
 }
 
+@media (min-width: 801px) and (max-width: 1000px) {
+  .work-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+  }
+
+  .work-header > .work-copy {
+    padding-top: 0;
+  }
+}
+
 .work-title > span {
   display: block;
   margin-top: 34px;
